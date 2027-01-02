@@ -1,0 +1,11 @@
+console.log('\nPlaywright Learning \n');
+let firstName = 'John Doe';
+let companyName = 'ABC Corp';
+let mobileNumber = 9873976593659;
+let isAutomation = true;
+let hasPlaywright;
+console.log('First Name:', firstName,'\nType of First Name:', typeof firstName);
+console.log('Company Name:', companyName,'\nType of Company Name:', typeof companyName);
+console.log('Mobile Number:', mobileNumber,'\nType of Mobile Number:', typeof mobileNumber);
+console.log('Is Automation:', isAutomation,'\nType of Is Automation:', typeof isAutomation);
+console.log('Has Playwright:', hasPlaywright,'\nType of Has Playwright:', typeof hasPlaywright);
